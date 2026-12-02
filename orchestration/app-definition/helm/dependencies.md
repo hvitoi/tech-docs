@@ -11,7 +11,7 @@ version: "0.1.0"
 dependencies:
   - name: redis # chart name in the repository
     version: "20.x.x" # semver range
-    repository: oci://registry-1.docker.io/bitnamicharts # or https://... or file://../local-chart
+    repository: oci://registry-1.docker.io/bitnamicharts # or https://... or file://../local-chart or @myrepo
     condition: redis.enabled # only installed if this value is true
     # alias: cache # rename the subchart (values key and resource names change accordingly)
     # tags: [backend] # enable/disable groups of dependencies via .Values.tags.backend
