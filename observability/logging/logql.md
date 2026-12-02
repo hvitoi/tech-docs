@@ -27,7 +27,7 @@
 {service_name="api"} | pod="api-7777ffcbc7-4fx7h"
 {service_name="italy-payments"} | detected_level!="info" # 4XX and 5XX errors
 {service_name="italy-payments"} | status=~"[45][0-9][0-9]" # 4XX and 5XX errors
-
+{service_name=~"api|card-auth"}
 ```
 
 ## Log operations
