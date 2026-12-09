@@ -1,8 +1,9 @@
 # SEPA Direct Debit (SDD) - SDD Collections
 
-- **Features**
-  - The transaction is initiated by the creditor (not debtor)
-  - The creditor pulls de money, and the `amount can vary over time`
+- The transaction is initiated by the creditor (not debtor)
+- The creditor pulls de money, and the `amount can vary over time`
+
+## Flow
 
 ## Outgoing vs. Incoming SDD
 
